@@ -67,7 +67,7 @@ export const ADSTERRA_POPUNDER_SCRIPT_URL =
  *     دائمًا **إلى جوار** زر المشاهدة الرسمي لا بدلًا منه، وبوسم sponsored/nofollow.
  * ───────────────────────────────────────────────────────────────────────────── */
 export const DEFAULT_ADSTERRA_SMARTLINK_URL =
-  'https://budgetezy.org/4/007b032a9debab97c0c52cf95649e9f9';
+  'https://furydonkeypharmacy.com/c71f0nh0?key=e98ed29e685da7d0f646c6adf71e66a7';
 
 /** الرابط الفعّال للسمارت لينك (مع إمكانية استبداله بالبيئة دون نشر كود جديد). */
 export function resolveAdsterraSmartlinkUrl(): string {
@@ -129,10 +129,9 @@ function buildIframeBannerUnit(
 
 /** 300×250 — فوق زر البث المباشر وتحته، وفي المساحات الجانبية. */
 export const ADSTERRA_BANNER_300X250 = buildIframeBannerUnit(
-  'd953c1d7a8ad9f57683ebfa61a9a6642',
+  '701dbec926e94a740a37b7a03d152b5f',
   300,
-  250,
-  'https://czernik.org/22/d953c1d7a8ad9f57683ebfa61a9a6642'
+  250
 );
 
 /** 728×90 — شريط أعلى الصفحة على شاشات الكمبيوتر والأجهزة الكبيرة فقط. */
@@ -147,6 +146,5 @@ export const ADSTERRA_BANNER_728X90 = buildIframeBannerUnit(
 export const ADSTERRA_HOSTS: readonly string[] = [
   'capitalhospitals.org',
   'czernik.org',
-  'budgetezy.org',
   'www.highrevenueformat.com',
 ];
