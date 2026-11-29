@@ -59,7 +59,7 @@ export function isAdsterraFormatEnabled(format: AdsterraFormat): boolean {
  *     يُحمَّل من <head> بالاستراتيجية afterInteractive (لا يعطّل أول رسم للصفحة).
  * ───────────────────────────────────────────────────────────────────────────── */
 export const ADSTERRA_POPUNDER_SCRIPT_URL =
-  'https://furydonkeypharmacy.com/45/91/b9/4591b9d89acaef4816e3858fcdd4fb8c.js';
+  'https://capitalhospitals.org/1/fc73223bee7064d8e723df38ee198ed3';
 
 /* ─────────────────────────────────────────────────────────────────────────────
  *  ② Smartlink — الرابط الذكي (تحويل مباشر بعمولة)
@@ -79,19 +79,19 @@ export function resolveAdsterraSmartlinkUrl(): string {
  *     يُحمَّل من نهاية <body> بالاستراتيجية lazyOnload: لا ينافس أي عنصر أساسي.
  * ───────────────────────────────────────────────────────────────────────────── */
 export const ADSTERRA_SOCIAL_BAR_SCRIPT_URL =
-  'https://furydonkeypharmacy.com/40/0b/61/400b61ec64c579e1e11e27f80157c8fc.js';
+  'https://czernik.org/14/3e9292f9170bf39952bcd35298116a5b';
 
 /* ─────────────────────────────────────────────────────────────────────────────
  *  ④ Native Banner — إعلان مدمج يظهر كأنه محتوى طبيعي
  *     المعرّف نفسه يُستخدم في حاوية الـ DOM وفي مسار السكربت، ويُبنى من مصدر واحد
  *     حتى لا يحدث انفصال بين الاثنين عند تغيير الوحدة مستقبلًا.
  * ───────────────────────────────────────────────────────────────────────────── */
-const ADSTERRA_NATIVE_KEY = '23d4da70cd556e8aef8683f8494212bb';
+const ADSTERRA_NATIVE_KEY = 'c192b77beb3c2ddab3cb96c9e25349bf';
 
 /** حاوية الـ Native Banner — يجب أن تظهر **مرة واحدة** في كل صفحة (معرّف HTML فريد). */
 export const ADSTERRA_NATIVE_CONTAINER_ID = `container-${ADSTERRA_NATIVE_KEY}`;
 
-export const ADSTERRA_NATIVE_SCRIPT_URL = `https://furydonkeypharmacy.com/${ADSTERRA_NATIVE_KEY}/invoke.js`;
+export const ADSTERRA_NATIVE_SCRIPT_URL = `https://czernik.org/21/${ADSTERRA_NATIVE_KEY}`;
 
 /* ─────────────────────────────────────────────────────────────────────────────
  *  ⑤ البانر المربع 300×250 و ⑥ البانر العريض 728×90
@@ -112,13 +112,18 @@ export interface AdsterraBannerUnit {
   readonly invokeUrl: string;
 }
 
-function buildIframeBannerUnit(key: string, width: number, height: number): AdsterraBannerUnit {
+function buildIframeBannerUnit(
+  key: string,
+  width: number,
+  height: number,
+  invokeUrl: string = `https://www.highrevenueformat.com/${key}/invoke.js`
+): AdsterraBannerUnit {
   return {
     format: width >= 728 ? 'banner728' : 'banner300',
     key,
     width,
     height,
-    invokeUrl: `https://www.highrevenueformat.com/${key}/invoke.js`,
+    invokeUrl,
   };
 }
 
@@ -131,13 +136,15 @@ export const ADSTERRA_BANNER_300X250 = buildIframeBannerUnit(
 
 /** 728×90 — شريط أعلى الصفحة على شاشات الكمبيوتر والأجهزة الكبيرة فقط. */
 export const ADSTERRA_BANNER_728X90 = buildIframeBannerUnit(
-  'd3ac0adacd0e9f8455c8174e938a797a',
+  '59d58419c4cdf64c3b380b8de59cf47b',
   728,
-  90
+  90,
+  'https://czernik.org/22/59d58419c4cdf64c3b380b8de59cf47b'
 );
 
 /** كل نطاقات الشبكة التي تتصل بها الصفحة — تُستخدم في dns-prefetch فقط (بلا تنزيل). */
 export const ADSTERRA_HOSTS: readonly string[] = [
-  'furydonkeypharmacy.com',
+  'capitalhospitals.org',
+  'czernik.org',
   'www.highrevenueformat.com',
 ];
