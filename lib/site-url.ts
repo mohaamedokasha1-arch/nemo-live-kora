@@ -1,6 +1,4 @@
-const DEFAULT_GATEWAY_ORIGIN = 'https://nemo-live-kora.vercel.app';
-
-function asOrigin(value: string | undefined): string | null {
+const DEFAULT_GATEWAY_ORIGIN = 'https://nemo-live-kora.mohaamedokasha1.workers.dev';function asOrigin(value: string | undefined): string | null {
   const trimmed = value?.trim();
   if (!trimmed) return null;
 
