@@ -3,6 +3,7 @@ import Link from 'next/link';
 import NemoLogo from '@/components/NemoLogo';
 import { NEMO_SPORTS_BASE_URL } from '@/lib/catalog';
 
+
 export default function Footer() {
   return (
     <footer className="kl-footer">
@@ -17,6 +18,7 @@ export default function Footer() {
           </span>
         </div>
 
+
         <div className="kl-footer-links">
           <a
             href={`${NEMO_SPORTS_BASE_URL}/competitions/egyptian-league`}
@@ -28,16 +30,16 @@ export default function Footer() {
           <a href={NEMO_SPORTS_BASE_URL} target="_blank" rel="noopener noreferrer">
             منصة NEMO Sports
           </a>
+          <a href="https://courseno.mohaamedokasha1.workers.dev" target="_blank" rel="noopener noreferrer">
+            COURSENO لتعلم الإنجليزي
+          </a>
+          <a href="https://piclizer.pages.dev" target="_blank" rel="noopener noreferrer">
+            Piclizer أدوات أونلاين
+          </a>
           <Link href="/news">الأخبار</Link>
         </div>
+
 
         <nav className="kl-footer-links kl-footer-legal" aria-label="روابط قانونية">
           <Link href="/about">من نحن</Link>
           <Link href="/contact">اتصل بنا</Link>
-          <Link href="/privacy-policy">سياسة الخصوصية</Link>
-          <Link href="/terms">شروط الاستخدام</Link>
-        </nav>
-      </div>
-    </footer>
-  );
-}
