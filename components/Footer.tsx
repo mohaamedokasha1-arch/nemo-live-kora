@@ -43,3 +43,10 @@ export default function Footer() {
         <nav className="kl-footer-links kl-footer-legal" aria-label="روابط قانونية">
           <Link href="/about">من نحن</Link>
           <Link href="/contact">اتصل بنا</Link>
+          <Link href="/privacy-policy">سياسة الخصوصية</Link>
+          <Link href="/terms">شروط الاستخدام</Link>
+        </nav>
+      </div>
+    </footer>
+  );
+}
