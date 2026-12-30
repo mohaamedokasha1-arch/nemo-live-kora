@@ -36,6 +36,9 @@ export default function Footer() {
           <a href="https://piclizer.pages.dev" target="_blank" rel="noopener noreferrer">
             Piclizer أدوات أونلاين
           </a>
+          <a href="https://cinema-elarab.pages.dev" target="_blank" rel="noopener noreferrer">
+            سينما العرب
+          </a>
           <Link href="/news">الأخبار</Link>
         </div>
 
